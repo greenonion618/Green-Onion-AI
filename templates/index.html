@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Onion AI</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    text-align:center;
+    margin-top:80px;
+}
+
+input{
+    width:500px;
+    padding:15px;
+    border-radius:30px;
+    border:1px solid #ccc;
+    font-size:18px;
+}
+
+.grid{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(2,200px);
+    gap:15px;
+    justify-content:center;
+}
+
+button{
+    padding:15px;
+    font-size:18px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+</style>
+
+</head>
+<body>
+
+<h1>🧅 Green Onion AI</h1>
+
+<form method="POST">
+
+<input
+type="text"
+name="keyword"
+placeholder="検索したいことを入力"
+required>
+
+<div class="grid">
+
+<button name="site" value="google">🔍 Google</button>
+
+<button name="site" value="chatgpt">🤖 ChatGPT</button>
+
+<button name="site" value="gemini">💎 Gemini</button>
+
+<button name="site" value="claude">🧠 Claude</button>
+
+<button name="site" value="perplexity">🌐 Perplexity</button>
+
+<button name="site" value="youtube">📺 YouTube</button>
+
+<button name="site" value="wikipedia">📖 Wikipedia</button>
+
+</div>
+
+</form>
+
+</body>
+</html>
